@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tesla Showroom</title>
+    <link rel="stylesheet" href="tesla.css">
+</head>
+<body>
+
+<header class="header">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Tesla_T_symbol.svg" alt="Logo Tesla" class="logo">
+    <h1>Tesla Showroom</h1>
+    <p>Explora nuestros modelos y agrégalos a tus favoritos</p>
+</header>
+
+<div class="container">
+
+    <!-- Formulario -->
+    <div id="formulario-section" class="form-card">
+        <h2>Agregar Modelo Tesla</h2>
+        <form id="form-tesla">
+            <div class="form-grid">
+                <input type="text" id="img" placeholder="URL de la imagen" required>
+                <input type="text" id="modelo" placeholder="Modelo" required>
+                <input type="number" id="año" placeholder="Año" required>
+                <input type="number" id="autonomia" placeholder="Autonomía (km)">
+                <input type="number" id="precio" placeholder="Precio" required>
+                <select id="disponible">
+                    <option value="true">Disponible</option>
+                    <option value="false">No Disponible</option>
+                </select>
+            </div>
+            <button type="submit" class="btn-primary">Agregar Modelo</button>
+            <button type="button" class="btn-primary" id="btn-cerrar-form">Cerrar</button>
+        </form>
+    </div>
+
+    <button id="btn-agregar" class="btn-primary">Agregar Modelo</button>
+
+    <!-- Buscador -->
+    <input type="text" id="buscador" placeholder="Buscar modelo..." class="buscador">
+
+    <!-- Lista de Tesla -->
+    <div id="lista-teslas" class="lista"></div>
+
+    <!-- Carrito -->
+    <div class="card">
+        <h2>Carrito de Favoritos</h2>
+        <ul id="carrito-lista"></ul>
+        <div class="total-box">Total: $<span id="total">0</span></div>
+    </div>
+</div>
+
+<!-- Modal -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span id="cerrar-modal" class="cerrar">&times;</span>
+        <img id="modal-img" src="" alt="">
+        <h2 id="modal-modelo"></h2>
+        <p id="modal-año"></p>
+        <p id="modal-autonomia"></p>
+        <p id="modal-precio"></p>
+        <p id="modal-disponible"></p>
+    </div>
+</div>
+
+<script src="tesla.js"></script>
+</body>
+</html>
+
+
